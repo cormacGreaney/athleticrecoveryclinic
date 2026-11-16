@@ -93,6 +93,7 @@ const jsonLd = {
   },
   address: {
     "@type": "PostalAddress",
+    postalCode: site.eircode,
     addressLocality: "Nenagh",
     addressRegion: "Tipperary",
     addressCountry: "IE",

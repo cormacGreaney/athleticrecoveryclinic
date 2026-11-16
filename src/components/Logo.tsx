@@ -58,7 +58,7 @@ export function BrandLink({
 }) {
   return (
     <Link
-      href="#top"
+      href="/"
       className={`inline-flex items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arc-green/70 ${className}`}
       aria-label="Athletic Recovery Clinic home"
     >

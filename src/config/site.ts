@@ -3,11 +3,12 @@ export const site = {
   shortName: "ARC",
   tagline: "Move better. Feel better. Recover better.",
   description:
-    "Sports massage, recovery treatments, and nutrition in Nenagh with Daniel Nolan. Now taking bookings from 16 October.",
+    "Sports massage, recovery treatments, and nutrition in Nenagh with Daniel Nolan. Open for bookings.",
   location: "Nenagh, Co. Tipperary",
   locationShort: "Nenagh",
-  bookingFrom: "16 October",
-  statusLine: "Booking from 16 October",
+  eircode: "E45 KC82",
+  addressLine: "E45 KC82, Nenagh, Co. Tipperary",
+  statusLine: "Open for bookings",
   country: "Ireland",
   instagram: "https://www.instagram.com/athleticrecoveryclinic/",
   instagramHandle: "@athleticrecoveryclinic",
@@ -23,10 +24,11 @@ export const site = {
 };
 
 export const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#services", label: "Services" },
-  { href: "#nutrition", label: "Nutrition" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#about", label: "About" },
+  { href: "/#services", label: "Services" },
+  { href: "/#nutrition", label: "Nutrition" },
+  { href: "/#contact", label: "Contact" },
+  { href: "/corporate", label: "For Businesses" },
 ] as const;
 
 export const services = [

@@ -44,7 +44,11 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-[0.95rem] font-medium text-white/70 transition-colors hover:text-white"
+              className={`text-[0.95rem] font-medium transition-colors ${
+                link.href === "/corporate"
+                  ? "hidden text-arc-green hover:text-arc-green-2 lg:inline"
+                  : "text-white/70 hover:text-white"
+              }`}
             >
               {link.label}
             </a>
@@ -61,7 +65,7 @@ export function Navbar() {
           >
             <IconInstagram className="h-5 w-5" />
           </a>
-          <a href="#contact" className="btn-primary">
+          <a href="/#contact" className="btn-primary">
             Book now
           </a>
         </div>
@@ -109,14 +113,16 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="flex min-h-14 items-center border-b border-white/8 font-display text-2xl font-medium tracking-tight text-white"
+              className={`flex min-h-14 items-center border-b border-white/8 font-display text-2xl font-medium tracking-tight ${
+                link.href === "/corporate" ? "text-arc-green" : "text-white"
+              }`}
             >
               {link.label}
             </a>
           ))}
           <div className="mt-8 flex flex-col gap-3">
             <a
-              href="#contact"
+              href="/#contact"
               onClick={() => setOpen(false)}
               className="btn-primary w-full"
             >

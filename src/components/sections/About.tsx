@@ -43,8 +43,8 @@ export function About() {
               want.
             </p>
             <p>
-              The clinic is now taking bookings from {site.bookingFrom} —
-              new and existing clients welcome.
+              The clinic is open for bookings — new and existing clients
+              welcome.
             </p>
           </div>
         </div>
@@ -76,9 +76,9 @@ export function About() {
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-[0.18em] text-white/40">
-                  Now booking
+                  Bookings
                 </dt>
-                <dd className="mt-1 text-white/85">From {site.bookingFrom}</dd>
+                <dd className="mt-1 text-white/85">Open</dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-[0.18em] text-white/40">

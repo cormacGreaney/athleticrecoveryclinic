@@ -33,9 +33,8 @@ export function Contact() {
           <p className="eyebrow">Contact</p>
           <h2 className="section-title mt-4">Book a session</h2>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg">
-            Now taking bookings from {site.bookingFrom}. WhatsApp or Instagram are the
-            quickest ways to book, or get in touch below if you have a
-            question.
+            WhatsApp or Instagram are the quickest ways to book, or get in
+            touch below if you have a question.
           </p>
           <a
             href={site.whatsapp}

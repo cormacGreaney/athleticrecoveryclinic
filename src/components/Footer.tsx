@@ -18,7 +18,9 @@ export function Footer() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-white/60 transition-colors hover:text-white"
+              className={`text-sm transition-colors hover:text-white ${
+                link.href === "/corporate" ? "text-arc-green" : "text-white/60"
+              }`}
             >
               {link.label}
             </a>
@@ -37,6 +39,14 @@ export function Footer() {
           >
             {site.email}
           </a>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-white/60 transition-colors hover:text-white"
+          >
+            {site.instagramHandle}
+          </a>
         </nav>
       </div>
       <div className="border-t border-white/6">
@@ -44,7 +54,10 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p>{site.locationShort}, Ireland</p>
+          <a href="/privacy" className="transition-colors hover:text-white">
+            Privacy
+          </a>
+          <p>{site.addressLine}</p>
         </div>
       </div>
     </footer>

@@ -1,6 +1,5 @@
 import Image from "next/image";
 import clinicTreatment from "../../../public/images/clinic-treatment.jpg";
-import danielTraining from "../../../public/images/daniel-training.jpg";
 import { qualifications, site } from "../../config/site";
 
 export function About() {
@@ -95,19 +94,6 @@ export function About() {
             </dl>
           </div>
         </aside>
-      </div>
-
-      <div className="section-inner mt-10 sm:mt-14">
-        <figure className="photo-frame relative aspect-[3/2]">
-          <Image
-            src={danielTraining}
-            alt="Daniel Nolan during a training session"
-            fill
-            sizes="(min-width: 72rem) 72rem, 100vw"
-            placeholder="blur"
-            className="object-cover object-[center_30%]"
-          />
-        </figure>
       </div>
     </section>
   );

@@ -28,7 +28,7 @@ export const navLinks = [
   { href: "/#services", label: "Services" },
   { href: "/#nutrition", label: "Nutrition" },
   { href: "/#contact", label: "Contact" },
-  { href: "/corporate", label: "For Businesses" },
+  { href: "/corporate", label: "Corporate Bookings" },
 ] as const;
 
 export const services = [

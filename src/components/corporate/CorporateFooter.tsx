@@ -10,7 +10,7 @@ export function CorporateFooter() {
           <a
             href={corporate.path}
             className="inline-flex rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arc-green/70"
-            aria-label="Athletic Recovery Clinic for Businesses"
+            aria-label="Athletic Recovery Clinic Corporate Bookings"
           >
             <Wordmark />
           </a>

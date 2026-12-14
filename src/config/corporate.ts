@@ -1,6 +1,6 @@
 export const corporate = {
   path: "/corporate",
-  navLabel: "For Businesses",
+  navLabel: "Corporate Bookings",
   title: "Corporate Wellness",
   programme: "ARC Corporate Wellness 2026/2027",
   description:
@@ -11,7 +11,7 @@ export const corporate = {
 export const corporateNav = [
   { href: "#services", label: "What we deliver" },
   { href: "#how-it-works", label: "How it works" },
-  { href: "#pricing", label: "Pricing" },
+  { href: "#pricing", label: "Wellness" },
   { href: "#ergonomics", label: "Ergonomics" },
   { href: "#enquire", label: "Enquire" },
 ] as const;

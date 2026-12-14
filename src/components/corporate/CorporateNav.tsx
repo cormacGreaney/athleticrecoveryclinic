@@ -41,11 +41,11 @@ export function CorporateNav() {
         <a
           href={corporate.path}
           className="inline-flex min-w-0 items-center gap-3 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-arc-green/70"
-          aria-label="Athletic Recovery Clinic for Businesses"
+          aria-label="Athletic Recovery Clinic Corporate Bookings"
         >
           <Wordmark compact priority />
           <span className="hidden border-l border-white/15 pl-3 text-[0.68rem] font-semibold tracking-[0.18em] text-white/50 uppercase sm:inline">
-            For Businesses
+            Corporate Bookings
           </span>
         </a>
 

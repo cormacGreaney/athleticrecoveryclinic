@@ -5,7 +5,7 @@ export function CorporateTeaser() {
     <section className="section-wrap pt-0" aria-labelledby="corporate-teaser-title">
       <div className="section-inner">
         <div className="nutrition-band px-6 py-10 sm:px-10 sm:py-14 lg:px-14">
-          <p className="eyebrow">For Businesses</p>
+          <p className="eyebrow">Corporate Bookings</p>
           <h2 id="corporate-teaser-title" className="section-title mt-4 max-w-2xl">
             Employee wellness, delivered on site.
           </h2>

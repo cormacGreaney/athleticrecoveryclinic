@@ -15,8 +15,8 @@ export function CorporateFooter() {
             <Wordmark />
           </a>
           <p className="mt-4 text-sm leading-relaxed text-white/50">
-            On-site sports massage, recovery treatments, and nutrition for
-            teams. {corporate.area}.
+            Employee wellness, delivered on site. {corporate.programme}, by
+            Athletic Recovery Clinic.
           </p>
         </div>
 

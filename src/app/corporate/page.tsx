@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { CorporateEnquiry } from "../../components/corporate/CorporateEnquiry";
+import { CorporateErgonomics } from "../../components/corporate/CorporateErgonomics";
 import { CorporateFooter } from "../../components/corporate/CorporateFooter";
 import { CorporateHero } from "../../components/corporate/CorporateHero";
 import { CorporateNav } from "../../components/corporate/CorporateNav";
+import { CorporatePricing } from "../../components/corporate/CorporatePricing";
 import { CorporateProcess } from "../../components/corporate/CorporateProcess";
 import { CorporateServices } from "../../components/corporate/CorporateServices";
+import { CorporateStats } from "../../components/corporate/CorporateStats";
 import { corporate } from "../../config/corporate";
 import { site } from "../../config/site";
 
@@ -15,10 +18,13 @@ export const metadata: Metadata = {
   description: corporate.description,
   keywords: [
     "corporate wellness Nenagh",
-    "workplace sports massage Tipperary",
-    "on-site recovery Nenagh",
-    "team nutrition Nenagh",
-    "corporate massage booking",
+    "corporate wellness Ireland",
+    "employee wellness day",
+    "workplace musculoskeletal treatment",
+    "on-site wellness Tipperary",
+    "workplace wellbeing talks",
+    "ergonomic workstation assessment Ireland",
+    "DSE assessment",
     site.name,
   ],
   openGraph: {
@@ -41,8 +47,11 @@ export default function CorporatePage() {
       <CorporateNav />
       <main id="main">
         <CorporateHero />
+        <CorporateStats />
         <CorporateServices />
         <CorporateProcess />
+        <CorporatePricing />
+        <CorporateErgonomics />
         <CorporateEnquiry />
       </main>
       <CorporateFooter />

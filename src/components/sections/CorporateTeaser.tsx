@@ -7,14 +7,14 @@ export function CorporateTeaser() {
         <div className="nutrition-band px-6 py-10 sm:px-10 sm:py-14 lg:px-14">
           <p className="eyebrow">For Businesses</p>
           <h2 id="corporate-teaser-title" className="section-title mt-4 max-w-2xl">
-            Bring recovery to your team.
+            Employee wellness, delivered on site.
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/62 sm:text-lg">
-            On-site sports massage, recovery treatments, and nutrition for
-            workplaces, clubs, and events around Nenagh.
+            Expert hands-on care brought to your workplace. Wellness days from
+            €495 a month, with an optional guest speaker for your team.
           </p>
           <a href={corporate.path} className="btn-primary mt-7 w-full sm:w-auto">
-            Corporate bookings
+            Corporate wellness
           </a>
         </div>
       </div>

@@ -51,7 +51,7 @@ const emptyEnquiry: Enquiry = {
 
 function buildEnquiry(values: Enquiry) {
   const lines = [
-    "Corporate booking enquiry",
+    "Corporate wellness enquiry",
     "",
     `Name: ${values.name.trim()}`,
     `Organisation: ${values.organisation.trim()}`,
@@ -193,7 +193,7 @@ export function CorporateEnquiry() {
     );
 
     if (channel === "email") {
-      openMailDraft(`Corporate booking - ${organisation}`, body);
+      openMailDraft(`Corporate wellness - ${organisation}`, body);
       return;
     }
 
@@ -209,10 +209,10 @@ export function CorporateEnquiry() {
       <div className="section-inner grid gap-10 md:grid-cols-[0.9fr_1.1fr] md:gap-14">
         <div>
           <p className="eyebrow">Enquire</p>
-          <h2 className="section-title mt-4">Book a workplace visit</h2>
+          <h2 className="section-title mt-4">Book your first wellness day</h2>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg">
-            Tell me about your team and I’ll come back with what I can do and
-            a quote.
+            Tell us about your team and which option suits, and we’ll get a
+            date in the diary.
           </p>
           <dl className="mt-8 space-y-5 border-t border-white/8 pt-6">
             <div>
